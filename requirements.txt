@@ -1,0 +1,5 @@
+oracledb
+pandas
+pyarrow
+python-dotenv
+google-cloud-storage
